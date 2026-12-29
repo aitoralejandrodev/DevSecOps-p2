@@ -14,7 +14,7 @@ jobs:
       - uses: actions/attest-build-provenance@v2
         with:
           subject-path: robot-demo.tar.gz
-      - uses:
+      - uses: actions/upload-artifact@v4
         with:
           name: robot-demo
           path: robot-demo.tar.gz
