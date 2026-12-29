@@ -1,0 +1,3 @@
+cosign verify-blob --key cosign.pub --bundle sbom.bundle.json sbom.json
+
+Verified OK
