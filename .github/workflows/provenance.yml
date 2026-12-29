@@ -11,3 +11,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: Package source
         run: tar -czf robot-demo.tar.gz robot_node.py
+      - uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: robot-demo.tar.gz
+      - uses:
+        with:
+          name: robot-demo
+          path: robot-demo.tar.gz
