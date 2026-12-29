@@ -1,0 +1,19 @@
+Loaded digest sha256:845705e9bcfcd7cd25a7dd8422b869bd51574ed9bd34ffa1f68f7262e86db939 for file://robot-demo.tar.gz
+Loaded 1 attestation from GitHub API
+
+The following policy criteria will be enforced:
+- Predicate type must match:................ https://slsa.dev/provenance/v1
+- Source Repository Owner URI must match:... https://github.com/aitoralejandrodev
+- Source Repository URI must match:......... https://github.com/aitoralejandrodev/DevSecOps-p2
+- Subject Alternative Name must match regex: ^https://github\.com/aitoralejandrodev/DevSecOps-p2/\.github/workflows/provenance\.yml(@(refs/.*|[0-9a-fA-F]+))?$
+- OIDC Issuer must match:................... https://token.actions.githubusercontent.com
+
+✓ Verification succeeded!
+
+The following 1 attestation matched the policy criteria
+
+- Attestation #1
+  - Build repo:..... aitoralejandrodev/DevSecOps-p2
+  - Build workflow:. .github/workflows/provenance.yml@refs/heads/main
+  - Signer repo:.... aitoralejandrodev/DevSecOps-p2
+  - Signer workflow: .github/workflows/provenance.yml@refs/heads/main
